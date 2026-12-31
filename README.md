@@ -38,8 +38,7 @@ flutter test
 
 ## Status
 
-Practice / template project based on a production structure. Requires the bundled Firebase configuration and the backend API referenced in `lib/core/networking/api_constants.dart` for live data; note `test/widget_test.dart` is still the default counter smoke test and does not match this app. Verification (2026-12-31): source inspected; Flutter run/analyze/test and a screenshot were not completed in this pass, so none is claimed.
-
+Practice / template project based on a production structure. Requires the bundled Firebase configuration and the backend API referenced in `lib/core/networking/api_constants.dart` for live data. Verified run (2026-12-31): `flutter pub get` (after bumping `intl`/`dependency_validator` constraints for current Flutter), `flutter analyze` with 0 errors, `flutter test` passing (stale default counter test replaced with an onboarding smoke test), and a release web build (`flutter build web -t lib/main_development.dart`) run and screenshotted locally — onboarding screen renders as designed at phone size.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)
