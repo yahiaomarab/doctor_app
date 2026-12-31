@@ -4,6 +4,10 @@
 
 A Flutter doctor-appointment app template with clean architecture, flavors and Firebase — structured like a production codebase.
 
+![Doctor app artwork](assets/images/doctor.png)
+
+_App artwork from the repo — not a screenshot._
+
 ## Features
 
 - Clean architecture: `core/` + `lib/features/`
@@ -22,7 +26,7 @@ A Flutter doctor-appointment app template with clean architecture, flavors and F
 
 ```bash
 flutter pub get
-flutter run
+flutter run -t lib/main_development.dart
 ```
 
 Checks:
@@ -34,8 +38,8 @@ flutter test
 
 ## Status
 
-Practice / template project based on a production structure.
+Practice / template project based on a production structure. Requires the bundled Firebase configuration and the backend API referenced in `lib/core/networking/api_constants.dart` for live data; note `test/widget_test.dart` is still the default counter smoke test and does not match this app. Verification (2026-12-31): source inspected; Flutter run/analyze/test and a screenshot were not completed in this pass, so none is claimed.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
